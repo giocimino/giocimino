@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Giovanni Cimino Rojas
 
-<!--
-**giocimino/giocimino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Estudiante de Ingeniería Informática | Aspirante a Desarrollador
+Apasionado por la tecnología, las bases de datos, Linux y el desarrollo de software. Actualmente estoy formándome para crecer en el mundo IT.
 
-Here are some ideas to get you started:
+## 🛠️ Stack Tecnológico
+- **Lenguajes**: Python, JavaScript, SQL
+- **Bases de Datos**: MySQL
+- **Sistemas Operativos**: Linux (Ubuntu), Windows
+- **Herramientas**: Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Proyectos destacados
+- **trabajos-**: Proyectos y ejercicios realizados durante mi formación (JavaScript)
+
+## 📚 Actualmente aprendiendo
+- Desarrollo Full Stack
+- Ciberseguridad
+- Cloud
+
+## 📬 Contacto
+- **LinkedIn**: https://www.linkedin.com/in/giovanni-cimino-rojas-6695a082
